@@ -1,0 +1,17 @@
+{
+  "name": "mongodb-crud",
+  "version": "1.0.0",
+  "description": "MongoDB",
+  "main": "app.js",
+  "scripts": {
+   "start": "node app.js",
+  "dev": "nodemon app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "mongodb": "^7.4.0"
+  }
+}
